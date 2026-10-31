@@ -22,3 +22,5 @@ frontend/dist/
 *.sqlite3
 *.db
 backend/data/*.db
+.vercel
+.env*

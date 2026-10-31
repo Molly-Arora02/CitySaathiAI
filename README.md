@@ -1,9 +1,10 @@
 # 🌟 CitySaathi (साथी)
 ### Bright, Joyful, Voice-First AI Mobility Companion for Delhi-NCR & Pan-India
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel%20Production-00C7B7.svg)](https://citysaathi-gamma.vercel.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Model](https://img.shields.io/badge/Model-Gemma%204%20(31B%20%2F%2026B--A4B)-B388FF.svg)](https://ai.google.dev)
-[![Deployment](https://img.shields.io/badge/Deploy-DigitalOcean%20App%20Platform-0080FF.svg)](./deploy/digitalocean-app.yaml)
+[![Deployment](https://img.shields.io/badge/Deploy-Vercel%20Serverless-black.svg)](https://citysaathi-gamma.vercel.app)
 [![Theme](https://img.shields.io/badge/Theme-Light%20Only-FFC93C.svg)]()
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local-2EC4B6.svg)]()
 
