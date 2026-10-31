@@ -4,7 +4,13 @@ import sqlite3
 from pathlib import Path
 from typing import List, Dict, Any, Optional, Tuple
 
+import os
+import tempfile
+
 DB_PATH = Path(__file__).resolve().parent.parent.parent / "data" / "delhi_transit.db"
+if os.environ.get("VERCEL") or os.environ.get("AWS_LAMBDA_FUNCTION_NAME"):
+    DB_PATH = Path(tempfile.gettempdir()) / "delhi_transit.db"
+
 METRO_JSON_PATH = Path(__file__).resolve().parent.parent.parent / "data" / "delhi_metro_network.json"
 BUS_JSON_PATH = Path(__file__).resolve().parent.parent.parent / "data" / "delhi_bus_routes.json"
 
